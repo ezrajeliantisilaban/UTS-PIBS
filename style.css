@@ -1,6 +1,3 @@
-/* ===== RESPONSIVE RED-IVORY LAYOUT (UTS COMPLIANT) ===== */
-
-/* === COLORS === */
 :root {
   --cherry: #3E1212;
   --rose: #732E2E;
@@ -10,7 +7,6 @@
   --text: #1E1412;
 }
 
-/* === BASE === */
 html, body {
   margin: 0;
   padding: 0;
@@ -21,8 +17,6 @@ html, body {
   scroll-behavior: smooth;
 }
 
-/* === HEADER === */
-/* === HEADER === */
 header {
   position: fixed;
   top: 0;
@@ -39,7 +33,6 @@ header {
   transition: all 0.3s ease;
 }
 
-/* profile image on header */
 .header-left {
   position: absolute;
   left: 40px;
@@ -58,7 +51,6 @@ header {
   transition: all 0.3s ease;
 }
 
-/* center title */
 header h1 {
   font-family: 'Cinzel Decorative', cursive;
   font-size: 2.3rem;
@@ -67,7 +59,6 @@ header h1 {
   transition: font-size 0.3s ease;
 }
 
-/* === SHRINKING HEADER ON SMALLER SCREENS === */
 @media (max-width: 900px) {
   header {
     height: 75px;
@@ -110,7 +101,6 @@ header h1 {
   }
 }
 
-/* === FOOTER === */
 footer {
   position: fixed;
   bottom: 0;
@@ -127,7 +117,6 @@ footer {
   box-sizing: border-box;
 }
 
-/* footer icons */
 .footer-right a {
   color: var(--ivory);
   margin: 0 0.6rem;
@@ -140,19 +129,16 @@ footer {
   transform: scale(1.2);
 }
 
-/* === LAYOUT WRAPPER === */
 .layout {
   display: grid;
   grid-template-columns: 18% 1fr 18%;
   height: 100%;
-  padding-top: 100px;  /* header space */
-  padding-bottom: 70px; /* footer space */
+  padding-top: 100px; 
+  padding-bottom: 70px;
   box-sizing: border-box;
   gap: 1.5rem;
 }
 
-/* === SIDEBARS === */
-/* === SIDEBARS (BASE) === */
 nav, aside {
   background: var(--champagne);
   padding: 1.2rem;
@@ -165,7 +151,6 @@ nav, aside {
   transition: all 0.3s ease;
 }
 
-/* NAV LINKS */
 nav ul {
   list-style: none;
   margin: 0;
@@ -188,9 +173,6 @@ nav a:hover {
   color: var(--ivory);
 }
 
-/* === SHRINKING BEHAVIOR === */
-
-/* Large tablet - slightly smaller sidebars */
 @media (max-width: 1024px) {
   nav, aside {
     padding: 1rem;
@@ -207,7 +189,6 @@ nav a:hover {
   }
 }
 
-/* Medium tablet - stack layout but still neat sidebars */
 @media (max-width: 768px) {
   .layout {
     display: flex;
@@ -229,7 +210,6 @@ nav a:hover {
   }
 }
 
-/* Small phones */
 @media (max-width: 480px) {
   nav, aside {
     padding: 0.7rem;
@@ -251,7 +231,6 @@ nav a:hover {
   }
 }
 
-/* === MAIN === */
 main {
   overflow-y: auto;
   height: calc(100vh - 170px);
@@ -271,7 +250,6 @@ main section:nth-child(even) {
   background: var(--champagne);
 }
 
-/* === TYPOGRAPHY === */
 h2 {
   font-family: 'Playfair Display', serif;
   font-size: 1.8rem;
@@ -291,7 +269,6 @@ h3 {
   color: var(--rose);
 }
 
-/* === BIO === */
 .bio-container {
   display: flex;
   align-items: center;
@@ -309,14 +286,12 @@ h3 {
   object-fit: cover;
 }
 
-/* === CARD SECTIONS === */
 .card p {
   margin: 0.5rem 0;
   padding-left: 1rem;
   border-left: 3px solid var(--gold);
 }
 
-/* === SKILLS === */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -328,7 +303,6 @@ h3 {
   border-radius: 8px;
 }
 
-/* === GALLERY === */
 .gallery-sub {
   text-align: center;
   margin-bottom: 1rem;
@@ -366,9 +340,6 @@ h3 {
   transform: scale(1.05);
 }
 
-/* === RESPONSIVE === */
-
-/* Tablet Landscape */
 @media (max-width: 1023px) and (min-width: 768px) {
   .layout {
     grid-template-columns: 25% 75%;
@@ -380,7 +351,7 @@ h3 {
   }
 }
 
-/* Tablet Portrait */
+
 @media (max-width: 767px) and (min-width: 481px) {
   .layout {
     display: flex;
@@ -398,7 +369,6 @@ h3 {
   }
 }
 
-/* Phone */
 @media (max-width: 480px) {
   .layout {
     display: flex;
